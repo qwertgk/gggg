@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>红色印记·文明同行</title>
+    <link rel="stylesheet" href="p.css">
+</head>
+<body>
+
+    <!-- 顶部导航 -->
+    <header>
+        <div class="nav">
+            ★ 红色印记·文明同行
+            <ul>
+                            <li><a href="#" class="active" onclick="switchPage('page-home', this); return false;">首页</a></li>
+                            <li><a href="#" onclick="switchPage('page-about', this); return false;">景区介绍</a></li>
+                            <li><a href="#" onclick="switchPage('page-civilized', this); return false;">文明宣传</a></li>
+                        </ul>
+        </div>
+    </header>
+
+    <!-- 界面1：首页 -->
+    <div id="page-home" class="page active">
+        <section class="banner">
+            <div class="slide active" style="background-image:url('images/1.jpg');">
+				 <div class="overlay">
+                    <h1>延安精神 永放光芒</h1>
+                    <p>走进革命圣地，感悟峥嵘岁月，做文明旅游践行者</p >
+                </div>
+            </div>
+            <div class="slide " style="background-image:url('images/2.jpg');">
+                <div class="overlay">
+                    <h1>宝塔山下 文明同行</h1>
+                    <p>爱护红色遗迹，遵守景区秩序，让文明与历史同行</p >
+                </div>
+            </div>
+            <div class="slide" style="background-image:url('images/3.jpg');">
+                <div class="overlay">
+                    <h1>红色旅游 文明相伴</h1>
+                    <p>铭记历史，不忘初心，共创和谐景区环境</p >
+                </div>
+            </div>
+        </section>
+
+        <section class="container">
+            <h2 class="title">核心服务与红色体验</h2>
+            <div class="grid-3">
+                <div class="card">
+                    <img src="images/6.jpg" alt="研学">
+                    <h3>延安红色研学</h3>
+                    <p>专业讲解员带队，重温入党誓词，开展爱国主义教育实践。</p >
+                </div>
+                <div class="card">
+                    <img src="images/4.jpg" alt="引导">
+                    <h3>文明旅游志愿服务</h3>
+                    <p>景区设立文明引导岗，提供咨询、饮水与不文明行为劝导服务。</p >
+                </div>
+                <div class="card">
+                    <img src="images/5.jpg"alt="展演">
+                    <h3>延安故事宣讲</h3>
+                    <p>在革命纪念馆开展红色经典诵读与延安精神演讲</p >
+                </div>
+            </div>
+        </section>
+<!-- 数据可视化 -->
+<section class="container">
+    <h2 class="title">景区红色服务数据可视化</h2>
+    <div class="viz-box">
+        <div class="viz-item">
+            <div class="viz-label"><span>革命文物保护完好率</span><span>98%</span></div>
+            <div class="viz-bar"><div class="viz-fill" style="width:98%;"></div></div>
+        </div>
+        <div class="viz-item">
+            <div class="viz-label"><span>游客文明旅游知晓率</span><span>95%</span></div>
+            <div class="viz-bar"><div class="viz-fill" style="width:95%;"></div></div>
+        </div>
+        <div class="viz-item">
+            <div class="viz-label"><span>志愿服务覆盖率</span><span>90%</span></div>
+            <div class="viz-bar"><div class="viz-fill" style="width:90%;"></div></div>
+        </div>
+        <div class="viz-item">
+            <div class="viz-label"><span>游客满意度</span><span>99.8%</span></div>
+            <div class="viz-bar"><div class="viz-fill" style="width:99.8%;"></div></div>
+        </div>
+    </div>
+</section>
+        
+		<!-- 首页宣传视频 -->
+		<section class="container">
+		    <h2 class="title">延安红色景区宣传片</h2>
+		    <div style="max-width:800px; margin:0 auto; text-align:center;">
+		        <video controls poster="..." style="width:100%; border-radius:8px; box-shadow:0 4px 16px rgba(0,0,0,.15);">
+		            <source src="media/9.mp4" type="video/mp4">
+		        </video>
+		        <p style="color:#666; font-size:14px; margin-top:10px;">▲ 点击播放：延安革命纪念地景区文明旅游宣传片</p >
+		    </div>
+		</section>
+		<!-- 3D 延安景点魔方 -->
+		<section class="cube-section">
+		    <h2 class="cube-title">更多景点等你解锁</h2>
+		    <div class="cube-line"></div>
+		
+		    <div class="cube-wrapper" onmouseenter="this.classList.add('expanded')">
+		        <div class="cube">
+		            <div class="cube-face face-front">
+		                <img src="images/1.jpg" alt="宝塔山">
+		                <span>宝塔山</span>
+		            </div>
+		            <div class="cube-face face-back">
+		                <img src="images/杨.jpg" alt="杨家岭">
+		                <span>杨家岭</span>
+		            </div>
+		            <div class="cube-face face-right">
+		                <img src="images/枣园.jpg" alt="枣园">
+		                <span>枣园旧址</span>
+		            </div>
+		            <div class="cube-face face-left">
+		                <img src="images/7.jpg" alt="延安革命纪念馆">
+		                <span>纪念馆</span>
+		            </div>
+		            <div class="cube-face face-top">
+		                <img src="images/王.jpg" alt="王家坪">
+		                <span>王家坪</span>
+		            </div>
+		            <div class="cube-face face-bottom">
+		                <img src="images/南泥湾.jpg" alt="南泥湾">
+		                <span>南泥湾</span>
+		            </div>
+		        </div>
+		    </div>
+	<a href="#" class="cube-btn" onclick="switchPage('page-about', this); return false;">了解旅游攻略</a>
+	    </section>
+	</div>
+	
+	<!-- 界面2：景区介绍（默认完全隐藏） -->	
+		    
+		</section>
+    <!-- 界面2：景区介绍（默认完全隐藏） -->
+    <div id="page-about" class="page">
+        <section class="container">
+            <h2 class="title">延安革命纪念地景区详细介绍</h2>
+    
+            <!-- 1. 总概况 + 宝塔山 -->
+            <div class="card" style="padding:30px; margin-bottom:25px;">
+                <h3>宝塔山与延安革命纪念地总概况</h3>
+                <img src="images/1.jpg" style="width:100%; height:340px; object-fit:cover; border-radius:8px; margin:15px 0;" alt="宝塔山">
+                <p style="margin-bottom:15px;">延安革命纪念地景区位于陕西省延安市，是全国重点爱国主义教育基地、国家5A级旅游景区，也是中国革命圣地的重要组成部分。景区核心涵盖宝塔山、杨家岭革命旧址、枣园革命旧址、延安革命纪念馆、王家坪革命旧址、南泥湾、清凉山等标志性红色景点，完整保留了中共中央在延安十三年间的光辉革命历史遗迹，承载着深厚的红色文化底蕴。</p >
+                <p style="margin-bottom:15px;">宝塔山位于延安城东南，是延安最著名的标志性建筑和革命圣地的象征。宝塔始建于唐代，历经宋、明、清多次修缮，塔高九层，巍然耸立于嘉岭山上。当年无数爱国青年和革命志士奔赴延安，第一眼望见的就是宝塔山，它成为指引中国革命走向胜利的精神灯塔。登临宝塔山，可俯瞰延安全城风貌与延河两岸新景，山间还留有历代摩崖石刻与烽火台遗迹。</p >
+                <p style="margin-bottom:5px;">作为红色文明旅游示范区，景区全面推进文明旅游建设，倡导游客在瞻仰红色遗迹、感悟延安精神的同时，爱护革命旧址文物、遵守公共参观秩序、践行绿色低碳出行，让红色基因与文明新风在圣地延安交相辉映。</p >
+            </div>
+    
+            <!-- 2. 杨家岭 -->
+            <div class="card" style="padding:30px; margin-bottom:25px;">
+                <h3>杨家岭革命旧址</h3>
+                <img src="images/杨.jpg" style="width:100%; height:320px; object-fit:cover; border-radius:8px; margin:15px 0;" alt="杨家岭">
+                <p style="margin-bottom:15px;">杨家岭革命旧址位于延安城西北约三公里处，是中共中央1938年至1947年的所在地，也是中国共产党历史上具有重大意义的革命圣地。这里曾召开过著名的中国共产党第七次全国代表大会和延安文艺座谈会，确立了毛泽东思想为党的指导思想，为中国革命指明了前进方向。</p >
+                <p style="margin-bottom:15px;">旧址内保存有庄严朴素的中央大礼堂、中央办公厅大楼，以及毛泽东、周恩来、朱德、刘少奇等老一辈革命家居住过的简朴窑洞。一排排依山而建的窑洞、一方方种满蔬菜的小院，生动再现了当年艰苦奋斗、密切联系群众的革命岁月。走进杨家岭，仿佛能听见当年代表们热烈的掌声与讨论声，深刻感受到中国共产党人实事求是、一心为民的崇高情怀。</p >
+                <p style="margin-bottom:5px;">如今景区不断加强文明参观引导，倡导游客安静瞻仰、爱护旧址设施、不乱刻乱画、不乱丢垃圾，在感悟延安精神的同时展现良好的文明素养。</p >
+            </div>
+    
+            <!-- 3. 枣园 -->
+            <div class="card" style="padding:30px; margin-bottom:25px;">
+                <h3>枣园革命旧址</h3>
+                <img src="images/枣园.jpg" style="width:100%; height:320px; object-fit:cover; border-radius:8px; margin:15px 0;" alt="枣园">
+                <p style="margin-bottom:15px;">枣园革命旧址位于延安城西北八公里处，这里林木葱郁、环境清幽，曾是中共中央书记处所在地。1944年至1947年，毛泽东等中央领导同志在此办公居住，领导了全党的整风运动、大生产运动以及筹备党的七大等重要工作，为中国抗日战争的胜利和解放战争做好了充分准备。</p >
+                <p style="margin-bottom:15px;">园内保存完好的窑洞旧居、书记处小礼堂、机要室以及当年种植的树木，见证了革命领袖与人民群众同甘共苦的历史。在枣园，老一辈革命家们身穿粗布衣、吃着小米饭，却胸怀天下、运筹帷幄，写下了大量指导中国革命的光辉著作。漫步枣园林荫道，古朴的院落与葱茏的绿树相映成趣，让人深切体会到“自力更生、艰苦奋斗”的延安精神内涵。</p >
+                <p style="margin-bottom:5px;">作为红色文明旅游的重要窗口，枣园景区积极倡导游客不攀折花木、不踩踏草坪、保持安静整洁，文明有序拍照，让文明旅游与红色瞻仰相互融合。</p >
+            </div>
+    
+            <!-- 4. 延安革命纪念馆 -->
+            <div class="card" style="padding:30px; margin-bottom:25px;">
+                <h3>延安革命纪念馆</h3>
+                <img src="images/7.jpg" style="width:100%; height:320px; object-fit:cover; border-radius:8px; margin:15px 0;" alt="延安革命纪念馆">
+                <p style="margin-bottom:15px;">延安革命纪念馆是新中国成立后最早建立的革命纪念馆之一，也是全面展示中共中央在延安十三年光辉历史的国家一级博物馆。纪念馆建筑气势恢宏，广场上矗立着毛泽东铜像，馆内陈列面积广阔，通过大量珍贵历史照片、革命文物、文献资料、雕塑油画以及多媒体场景复原，系统展现了从红军长征到达陕北、抗日战争到解放战争时期的伟大历程。</p >
+                <p style="margin-bottom:15px;">馆藏文物多达数万件，包括当年使用过的步枪、纺车、油灯、文件手稿、生活用具等。一件件斑驳的实物、一幅幅感人的历史画面，真实再现了延安时期军事斗争、政权建设、经济建设、文化教育等各个方面的辉煌成就，让参观者深刻体会“全心全意为人民服务”的根本宗旨和延安精神的伟大力量。</p >
+                <p style="margin-bottom:5px;">景区倡导文明有序参观，自觉排队入馆，不触摸展品、不大声喧哗、不使用闪光灯拍照，让每一位游客在庄重肃穆的氛围中接受红色教育洗礼。</p >
+            </div>
+    
+            <!-- 5. 王家坪 -->
+            <div class="card" style="padding:30px; margin-bottom:25px;">
+                <h3>王家坪革命旧址</h3>
+                <img src="images/王.jpg" style="width:100%; height:320px; object-fit:cover; border-radius:8px; margin:15px 0;" alt="王家坪">
+                <p style="margin-bottom:15px;">王家坪革命旧址位于延安城西北，隔延河与延安城相望，是中共中央军委和八路军总部1937年至1947年的所在地。这里曾是指导全国抗日战争和解放战争的重要指挥中心，朱德、彭德怀、叶剑英等老一辈军事家在此运筹帷幄，指挥千军万马，为民族独立和人民解放立下了不朽功勋。</p >
+                <p style="margin-bottom:15px;">旧址内保存有军委礼堂、军委会议室、作战研究室、防空洞以及毛泽东、朱德等领导人旧居。简朴的院落与窑洞展现了老一辈革命家艰苦朴素、严谨务实的革命风范。在王家坪，还可以看到当年八路军总部发布命令、研究战局的场景复原，是了解人民军队发展历程和延安红色军事历史的重要课堂。</p >
+                <p style="margin-bottom:5px;">如今这里已成为重要的爱国主义教育基地，景区提倡文明礼让、有序参观，爱护革命旧址建筑与陈列设施，共同维护红色旧址庄严整洁的环境。</p >
+            </div>
+    
+            <!-- 6. 南泥湾 -->
+            <div class="card" style="padding:30px; margin-bottom:25px;">
+                <h3>南泥湾景区</h3>
+                <img src="images/南泥湾.jpg" style="width:100%; height:320px; object-fit:cover; border-radius:8px; margin:15px 0;" alt="南泥湾">
+                <p style="margin-bottom:15px;">南泥湾位于延安东南方向，是举世闻名的“大生产运动”发源地，也是“自力更生、艰苦奋斗”南泥湾精神的诞生地。1941年起，八路军第三五九旅响应党中央号召，发扬“自己动手、丰衣足食”的精神，披荆斩棘、开荒种地，把荒无人烟的烂泥湾改造成“陕北好江南”，谱写了中国革命史上艰苦奋斗的壮丽篇章。</p >
+                <p style="margin-bottom:15px;">如今的南泥湾既有大生产运动展览馆、三五九旅旅部旧址、九龙泉、烈士纪念碑等红色遗迹，也有稻田连片、湿地优美的生态田园风光，是红色教育与绿色生态旅游相结合的特色景区。游客在此不仅能了解当年开荒生产的感人事迹，还能欣赏陕北黄土高原上的江南秀色。</p >
+                <p style="margin-bottom:5px;">景区倡导游客文明出行、爱护农田与生态环境，不踩踏庄稼植被、不乱丢垃圾、注意防火安全，让南泥湾精神与文明新风共同传承。</p >
+            </div>
+			<!-- 旅游攻略 -->
+			<div class="card" style="padding:30px; margin-bottom:25px; border-top:4px solid #C62828;">
+			    <h3 style="color:#C62828; margin-bottom:15px;">延安红色旅游攻略</h3>
+			
+			    <h4 style="color:#B71C1C; margin:12px 0 6px;">🕒 最佳游览时间</h4>
+			    <p>延安四季分明，春秋两季（4-5月、9-10月）气候最舒适，最适合参观旧址与登宝塔山；夏季绿树成荫，可去南泥湾感受生态风光；冬季可体验陕北雪景与红色圣地庄重氛围。</p >
+			
+			    <h4 style="color:#B71C1C; margin:12px 0 6px;">📍 经典路线推荐</h4>
+			    <p><strong>一日游：</strong>宝塔山 → 延安革命纪念馆 → 杨家岭革命旧址 → 枣园革命旧址 → 清凉山新闻旧址。</p >
+			    <p><strong>两日游：</strong>第一天宝塔山 + 纪念馆 + 杨家岭 + 枣园；第二天王家坪 + 南泥湾 + 梁家河红色教育基地，深入感受延安精神与乡村振兴新貌。</p >
+			
+			    <h4 style="color:#B71C1C; margin:12px 0 6px;">🚌 交通与预约贴士</h4>
+			    <p>延安市区内公交、旅游专线可直达各大旧址；部分纪念馆需提前实名预约，建议错峰参观；景区内请文明排队、爱护文物，禁止吸烟和携带火种。</p >
+			</div>
+			<!-- 延安当地美食 -->
+			<div class="card" style="padding:30px; margin-bottom:25px; border-top:4px solid #D4AF37;">
+			    <h3 style="color:#C62828; margin-bottom:15px;">🍜 延安当地特色美食</h3>
+			
+			    <div class="grid-3" style="margin-top:15px;">
+			        <div class="card" style="padding:15px;">
+			            <img src="images/10.jpg" style="width:100%; height:180px; object-fit:cover; border-radius:6px;" alt="延安洋芋擦擦">
+			            <h4 style="color:#C62828; margin:10px 0 6px;">洋芋擦擦</h4>
+			            <p>延安经典传统小吃，土豆擦丝拌面蒸熟，配蒜泥辣子，香软可口，是陕北人家常美味。</p >
+			        </div>
+			
+			        <div class="card" style="padding:15px;">
+			            <img src="images/14.jpg" style="width:100%; height:180px; object-fit:cover; border-radius:6px;" alt="延安羊肉泡馍">
+			            <h4 style="color:#C62828; margin:10px 0 6px;">陕北羊肉泡馍</h4>
+			            <p>汤鲜肉烂、馍筋味浓，暖胃耐饥，是来延安必尝的陕北风味主食。</p >
+			        </div>
+			
+			        <div class="card" style="padding:15px;">
+			            <img src="images/13.jpg" style="width:100%; height:180px; object-fit:cover; border-radius:6px;" alt="子长煎饼">
+			            <h4 style="color:#C62828; margin:10px 0 6px;">子长煎饼</h4>
+			            <p>薄如蝉翼、筋道爽滑，卷入土豆丝、豆腐干和辣酱，风味独特。</p >
+			        </div>
+			
+			        <div class="card" style="padding:15px;">
+			            <img src="images/12.jpg" style="width:100%; height:180px; object-fit:cover; border-radius:6px;" alt="延安抿节">
+			            <h4 style="color:#C62828; margin:10px 0 6px;">延安抿节</h4>
+			            <p>用豌豆面或杂面制成，配上臊子汤和调料，口感细腻，营养丰富。</p >
+			        </div>
+			
+			        <div class="card" style="padding:15px;">
+			            <img src="images/15.jpg" style="width:100%; height:180px; object-fit:cover; border-radius:6px;" alt="洛川苹果">
+			            <h4 style="color:#C62828; margin:10px 0 6px;">洛川苹果</h4>
+			            <p>延安洛川特产，色泽红润、脆甜多汁，是国家地理标志农产品。</p >
+			        </div>
+			
+			        <div class="card" style="padding:15px;">
+			            <img src="images/11.jpg" style="width:100%; height:180px; object-fit:cover; border-radius:6px;" alt="黄米馍馍">
+			            <h4 style="color:#C62828; margin:10px 0 6px;">黄米馍馍</h4>
+			            <p>用软黄米发酵蒸制，金黄软糯、甜香扑鼻，是陕北传统年节美食。</p >
+			        </div>
+			    </div>
+			</div>
+			</section>
+			</div>
+    <!-- 界面3：文明宣传（默认完全隐藏） -->
+	
+    <div id="page-civilized" class="page">
+        <section class="container">
+            <h2 class="title">文明旅游倡议与预约</h2>
+            <div class="grid-3" style="margin-bottom:40px;">
+                <div class="card"><h3>1. 尊重历史</h3><p>不在旧址、纪念碑上涂写刻画，拍照保持庄重。</p ></div>
+                <div class="card"><h3>2. 遵守秩序</h3><p>排队入场，不大声喧哗，垃圾分类投放。</p ></div>
+                <div class="card"><h3>3. 绿色安全</h3><p>禁烟禁火，注意安全警示，照顾好老人儿童。</p ></div>
+            </div>
+<!-- 实时参观时间表 -->
+<div class="card" style="padding:30px; margin-bottom:25px;">
+    <h3 style="color:#C62828; margin-bottom:10px;">🕒 延安景区实时参观时间表</h3>
+    <p style="margin-bottom:15px;">当前时间：<span id="liveTime" style="color:#C62828; font-weight:bold;">--:--:--</span></p>
+
+    <table style="width:100%; border-collapse:collapse; text-align:left; font-size:14px;">
+        <thead>
+            <tr style="background:#C62828; color:#fff;">
+                <th style="padding:10px;">景点</th>
+                <th style="padding:10px;">开放时间</th>
+                <th style="padding:10px;">实时状态</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr style="border-bottom:1px solid #eee;">
+                <td style="padding:10px;">宝塔山</td>
+                <td style="padding:10px;">08:00 - 18:00</td>
+                <td style="padding:10px;" data-open="8" data-close="18">--</td>
+            </tr>
+            <tr style="border-bottom:1px solid #eee;">
+                <td style="padding:10px;">杨家岭革命旧址</td>
+                <td style="padding:10px;">08:30 - 17:30</td>
+                <td style="padding:10px;" data-open="8.5" data-close="17.5">--</td>
+            </tr>
+            <tr style="border-bottom:1px solid #eee;">
+                <td style="padding:10px;">枣园革命旧址</td>
+                <td style="padding:10px;">08:30 - 17:30</td>
+                <td style="padding:10px;" data-open="8.5" data-close="17.5">--</td>
+            </tr>
+            <tr>
+                <td style="padding:10px;">延安革命纪念馆</td>
+                <td style="padding:10px;">09:00 - 17:00</td>
+                <td style="padding:10px;" data-open="9" data-close="17">--</td>
+            </tr>
+        </tbody>
+    </table>
+    <p style="margin-top:15px; color:#666; font-size:13px;">※ 请根据开放时间文明有序参观，闭馆前30分钟停止入场。</p>
+</div>
+            <form class="form-box" id="promiseForm">
+                <div class="form-group"><label>姓名 *</label><input type="text" required></div>
+                <div class="form-group"><label>联系电话 *</label><input type="tel" required></div>
+                <div class="form-group"><label>预约日期 *</label><input type="date" required></div>
+                <div class="form-group">
+                    <label>参观类型（单选）</label>
+                    <label><input type="radio" name="type" checked> 个人/家庭</label>
+                    <label><input type="radio" name="type"> 团队/党建</label>
+                </div>
+                <div class="form-group">
+                    <label>文明承诺（多选）</label>
+                    <label><input type="checkbox" checked> 爱护文物</label>
+                    <label><input type="checkbox"> 遵守秩序</label>
+                    <label><input type="checkbox"> 绿色出行</label>
+                </div>
+                <button type="submit" class="btn">提交预约</button>
+            </form>
+        </section>
+    </div>
+
+    <footer>
+        <p>© 2025 红色印记·文明同行 景区宣传网站</p >
+    </footer>
+
+    <script src="oo.js"></script>
+	<!-- 图片点击放大灯箱 -->
+	<div id="lightbox" style="display:none; position:fixed; left:0; top:0; width:100%; height:100%; background:rgba(0,0,0,0.88); z-index:99999; align-items:center; justify-content:center; cursor:zoom-out;">
+	    <img id="lightbox-img" src="" style="max-width:92%; max-height:88%; border-radius:8px; box-shadow:0 0 30px rgba(255,255,255,0.3);">
+	</div>
+	
+	<script>
+	    // 单击任意景区介绍图片放大
+	    document.addEventListener('click', function(e) {
+	        var img = e.target.closest('#page-about img');
+	        var lightbox = document.getElementById('lightbox');
+	        var lightboxImg = document.getElementById('lightbox-img');
+	
+	        if (img) {
+	            lightboxImg.src = img.src;
+	            lightbox.style.display = 'flex';
+	        } else if (e.target === lightbox) {
+	            lightbox.style.display = 'none';
+	            lightboxImg.src = '';
+	        }
+	    });
+	</script>
+	<!-- 返回顶部 -->
+	<a href="#" onclick="window.scrollTo({top:0, behavior:'smooth'}); return false;" 
+	   style="position:fixed; right:25px; bottom:85px; z-index:99999; width:46px; height:46px; line-height:46px; text-align:center; border-radius:50%; background:#C62828; color:#fff; font-size:20px; text-decoration:none; box-shadow:0 4px 12px rgba(0,0,0,0.25); transition:all 0.3s;"
+	   onmouseover="this.style.background='#D4AF37'; this.style.transform='scale(1.15) translateY(-4px)';"
+	   onmouseout="this.style.background='#C62828'; this.style.transform='none';">↑</a>
+</body>
+</html>
